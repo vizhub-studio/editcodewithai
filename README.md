@@ -20,7 +20,7 @@ npm test
 npm run build
 ```
 
-The package also defines benchmark-related scripts; consult their source and prerequisites before using them. The commands above are the basic non-deployment verification path.
+The commands above are the basic non-deployment verification path.
 
 ## Overview
 
@@ -348,20 +348,6 @@ When preparing files for the prompt via `prepareFilesForPrompt`, large files are
 - Regular files: truncated to **500 lines**, each line capped at **200 characters**.
 - CSV and JSON files: truncated to **50 lines** (these files tend to be very large).
 - Image files: excluded entirely (see above).
-
-## Benchmarking
-
-The project includes a benchmarking system for evaluating LLM edit quality across different models and edit formats.
-
-```bash
-# Run benchmarks
-npm run benchmark
-
-# Grade results
-npm run grade
-```
-
-Benchmarks live in the `benchmarks/` directory. Results, caches, and challenges are gitignored to keep the repository size small.
 
 ## OpenRouter Cost Tracking
 

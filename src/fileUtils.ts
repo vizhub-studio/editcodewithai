@@ -326,7 +326,11 @@ export function applyHybridEditsSafe(
   parseWholeFiles: (text: string) => FileCollection,
   options: ApplyOptions = {},
 ): ApplyResult {
-  const diffResult = applyDiffsSafe(originalFiles, parseDiffs(responseText), options);
+  const diffResult = applyDiffsSafe(
+    originalFiles,
+    parseDiffs(responseText),
+    options,
+  );
   const parsedWholeFiles = parseWholeFiles(responseText);
 
   const changedFiles = mergeFileChanges(diffResult.files, parsedWholeFiles);

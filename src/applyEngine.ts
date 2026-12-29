@@ -1,6 +1,11 @@
 import { VizFiles } from "@vizhub/viz-types";
 import { findAnchor } from "./matching";
-import type { ApplyOptions, ApplyResult, ApplyWarning, ParsedEdit } from "./types";
+import type {
+  ApplyOptions,
+  ApplyResult,
+  ApplyWarning,
+  ParsedEdit,
+} from "./types";
 
 type FileResolution =
   { kind: "found"; id: string } | { kind: "ambiguous" } | { kind: "none" };

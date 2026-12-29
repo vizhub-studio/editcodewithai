@@ -14,9 +14,6 @@
     "prepublishOnly": "npm run build",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "benchmark": "vite-node src/benchmarks/cli.ts run; cp -r ./benchmarks grader-app/public",
-    "grade": "ts-node src/benchmarks/cli.ts grade",
-    "benchmark:help": "ts-node src/benchmarks/cli.ts help",
     "upgrade": "ncu -u",
     "prettier": "prettier {*.*,**/*.*} --write"
   },
@@ -44,23 +41,22 @@
     "@vizhub/viz-types": "^1.0.0",
     "@vizhub/viz-utils": "^2.0.0",
     "dotenv": "^18.0.10",
-    "llm-code-format": "^3.3.0"
+    "llm-code-format": "^4.1.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@langchain/core": "^1.5.1",
-    "@langchain/openai": "^1.8.5",
+    "@langchain/core": "^1.5.7",
+    "@langchain/openai": "^1.9.1",
     "cors": "^2.8.6",
-    "eslint": "^10.15.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
     "express": "^5.3.0",
-    "langchain": "^1.6.8",
+    "langchain": "^1.6.16",
     "npm-check-updates": "^23.1.1",
-    "prettier": "^3.10.1",
-    "puppeteer": "^25.18.1",
-    "ts-node": "^10.9.2",
+    "prettier": "^3.10.3",
+    "puppeteer": "^26.3.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.74.0",
-    "vitest": "^5.1.1"
+    "typescript-eslint": "^8.79.0",
+    "vitest": "^5.1.2"
   }
 }
